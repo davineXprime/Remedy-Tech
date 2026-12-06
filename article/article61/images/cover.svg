@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0f172a"/>
+  <defs>
+    <linearGradient id="watchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <!-- Watch body -->
+  <rect x="280" y="100" width="240" height="280" rx="40" fill="url(#watchGrad)" stroke="#64748b" stroke-width="4"/>
+  <!-- Screen -->
+  <rect x="300" y="120" width="200" height="240" rx="20" fill="url(#screenGrad)"/>
+  <!-- Watch face elements -->
+  <text x="400" y="200" text-anchor="middle" fill="#ffffff" font-size="48" font-family="Arial, sans-serif" font-weight="bold">10</text>
+  <text x="400" y="250" text-anchor="middle" fill="#94a3b8" font-size="36" font-family="Arial, sans-serif">09</text>
+  <text x="340" y="300" fill="#6ee7b7" font-size="14" font-family="Arial, sans-serif">Steps</text>
+  <text x="340" y="320" fill="#ffffff" font-size="18" font-family="Arial, sans-serif">12,003</text>
+  <text x="440" y="300" fill="#fbbf24" font-size="14" font-family="Arial, sans-serif">HR</text>
+  <text x="440" y="320" fill="#ffffff" font-size="18" font-family="Arial, sans-serif">85</text>
+  <!-- Strap top -->
+  <rect x="340" y="40" width="120" height="70" rx="15" fill="#1e293b"/>
+  <!-- Strap bottom -->
+  <rect x="340" y="380" width="120" height="70" rx="15" fill="#1e293b"/>
+  <!-- Side button -->
+  <rect x="520" y="180" width="12" height="40" rx="6" fill="#64748b"/>
+  <!-- Accent circles on strap -->
+  <circle cx="370" cy="55" r="6" fill="#334155"/>
+  <circle cx="400" cy="55" r="6" fill="#334155"/>
+  <circle cx="430" cy="55" r="6" fill="#334155"/>
+  <circle cx="370" cy="445" r="6" fill="#334155"/>
+  <circle cx="400" cy="445" r="6" fill="#334155"/>
+  <circle cx="430" cy="445" r="6" fill="#334155"/>
+  <!-- Brand accent -->
+  <circle cx="400" cy="250" r="80" fill="none" stroke="#059669" stroke-width="2" opacity="0.3"/>
+</svg>
