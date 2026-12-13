@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Watch body -->
+  <rect x="280" y="80" width="240" height="290" rx="40" fill="#1e293b" stroke="#64748b" stroke-width="4"/>
+  <!-- Screen -->
+  <rect x="300" y="100" width="200" height="250" rx="28" fill="url(#screen)" opacity="0.9"/>
+  <!-- Screen content -->
+  <circle cx="400" cy="180" r="35" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.8"/>
+  <text x="400" y="190" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">12:48</text>
+  <text x="400" y="230" font-family="Arial, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Heart Rate 72</text>
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="14" fill="#e2e8f0" text-anchor="middle">Steps 8,420</text>
+  <!-- Band -->
+  <rect x="350" y="50" width="100" height="40" rx="10" fill="#334155"/>
+  <rect x="350" y="360" width="100" height="50" rx="10" fill="#334155"/>
+  <!-- Accent -->
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="16" fill="#6ee7b7" text-anchor="middle">Amazfit Bip 6</text>
+</svg>
