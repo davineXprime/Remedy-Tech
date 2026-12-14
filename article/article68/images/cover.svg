@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Phone body -->
+  <rect x="270" y="50" width="260" height="350" rx="30" fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+  <!-- Screen -->
+  <rect x="285" y="70" width="230" height="310" rx="20" fill="url(#screen)" opacity="0.95"/>
+  <!-- Notch/camera -->
+  <circle cx="400" cy="85" r="6" fill="#0f172a"/>
+  <!-- Screen content -->
+  <rect x="310" y="120" width="180" height="40" rx="8" fill="rgba(255,255,255,0.2)"/>
+  <text x="400" y="145" font-family="Arial, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Galaxy A15 5G</text>
+  <circle cx="340" cy="200" r="25" fill="#ffffff" opacity="0.9"/>
+  <circle cx="460" cy="200" r="25" fill="#ffffff" opacity="0.9"/>
+  <rect x="310" y="250" width="180" height="80" rx="10" fill="rgba(255,255,255,0.15)"/>
+  <!-- Accent -->
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="16" fill="#6ee7b7" text-anchor="middle">Samsung Galaxy A15 5G</text>
+</svg>
