@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Watch band -->
+  <path d="M280 120 Q400 80 520 120 L510 330 Q400 370 290 330 Z" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  <path d="M300 140 Q400 110 500 140" fill="none" stroke="#3b82f6" stroke-width="3" opacity="0.6"/>
+  <path d="M305 310 Q400 340 495 310" fill="none" stroke="#f97316" stroke-width="3" opacity="0.6"/>
+  <!-- Watch body -->
+  <circle cx="400" cy="225" r="110" fill="url(#face)" stroke="#94a3b8" stroke-width="4"/>
+  <!-- Screen -->
+  <circle cx="400" cy="225" r="95" fill="#0f172a"/>
+  <!-- Screen content -->
+  <text x="400" y="200" font-family="Arial, sans-serif" font-size="48" fill="#3b82f6" text-anchor="middle" font-weight="bold">10</text>
+  <text x="400" y="250" font-family="Arial, sans-serif" font-size="48" fill="#f97316" text-anchor="middle" font-weight="bold">08</text>
+  <circle cx="460" cy="180" r="18" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+  <text x="460" y="185" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">89</text>
+  <rect x="320" y="270" width="160" height="8" rx="4" fill="#334155"/>
+  <rect x="320" y="270" width="100" height="8" rx="4" fill="#f97316"/>
+  <!-- Accent -->
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="16" fill="#6ee7b7" text-anchor="middle">Samsung Galaxy Watch FE</text>
+</svg>
