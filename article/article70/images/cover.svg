@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Band -->
+  <path d="M270 140 Q400 90 530 140 L520 320 Q400 370 280 320 Z" fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+  <path d="M290 155 Q400 115 510 155" fill="none" stroke="#22d3ee" stroke-width="4" opacity="0.7"/>
+  <path d="M295 305 Q400 345 505 305" fill="none" stroke="#a3e635" stroke-width="4" opacity="0.7"/>
+  <!-- Case -->
+  <circle cx="400" cy="225" r="115" fill="url(#case)" stroke="#cbd5e1" stroke-width="6"/>
+  <!-- Screen -->
+  <circle cx="400" cy="225" r="98" fill="#0f172a"/>
+  <!-- Screen content -->
+  <text x="400" y="195" font-family="Arial, sans-serif" font-size="56" fill="#a3e635" text-anchor="middle" font-weight="bold">10</text>
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="56" fill="#22d3ee" text-anchor="middle" font-weight="bold">09</text>
+  <circle cx="455" cy="175" r="20" fill="#1e293b" stroke="#a3e635" stroke-width="2"/>
+  <text x="455" y="180" font-family="Arial, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">92</text>
+  <rect x="330" y="275" width="140" height="10" rx="5" fill="#334155"/>
+  <rect x="330" y="275" width="95" height="10" rx="5" fill="#a3e635"/>
+  <!-- Buttons -->
+  <rect x="512" y="190" width="16" height="28" rx="4" fill="#64748b"/>
+  <rect x="512" y="230" width="16" height="28" rx="4" fill="#64748b"/>
+  <!-- Label -->
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="18" fill="#6ee7b7" text-anchor="middle">Amazfit Active 3 Premium</text>
+</svg>
