@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d1fae5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="phone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#334155;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#6ee7b7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" />
+  <!-- Phone body -->
+  <rect x="280" y="60" width="240" height="380" rx="36" fill="url(#phone)" stroke="#475569" stroke-width="4" />
+  <!-- Screen -->
+  <rect x="300" y="90" width="200" height="320" rx="20" fill="url(#screen)" />
+  <!-- Punch hole -->
+  <circle cx="400" cy="110" r="8" fill="#1e293b" />
+  <!-- Screen content -->
+  <text x="400" y="200" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle">REDMI</text>
+  <text x="400" y="240" font-family="Inter, sans-serif" font-size="24" fill="#f0fdf4" text-anchor="middle">15C</text>
+  <rect x="360" y="280" width="80" height="40" rx="8" fill="#ffffff" opacity="0.2" />
+  <text x="400" y="305" font-family="Inter, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle">120Hz</text>
+  <!-- Camera bump -->
+  <rect x="310" y="80" width="60" height="50" rx="12" fill="#0f172a" />
+  <circle cx="330" cy="100" r="8" fill="#64748b" />
+  <circle cx="350" cy="100" r="8" fill="#64748b" />
+  <!-- Subtle accent -->
+  <circle cx="400" cy="250" r="180" fill="none" stroke="#059669" stroke-width="1.5" opacity="0.15" />
+</svg>
