@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d1fae5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="phone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#6ee7b7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" />
+  <!-- Phone body -->
+  <rect x="280" y="60" width="240" height="380" rx="36" fill="url(#phone)" stroke="#334155" stroke-width="4" />
+  <!-- Screen -->
+  <rect x="296" y="80" width="208" height="340" rx="24" fill="url(#screen)" />
+  <!-- Camera bar -->
+  <rect x="360" y="92" width="80" height="20" rx="10" fill="#0f172a" />
+  <!-- Screen content -->
+  <text x="400" y="220" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle">A15</text>
+  <text x="400" y="260" font-family="Inter, sans-serif" font-size="16" fill="#f0fdf4" text-anchor="middle">5G AMOLED</text>
+  <rect x="340" y="290" width="120" height="8" rx="4" fill="#ffffff" opacity="0.3" />
+  <rect x="340" y="310" width="80" height="8" rx="4" fill="#ffffff" opacity="0.2" />
+  <!-- Subtle accent -->
+  <rect x="260" y="40" width="280" height="420" rx="40" fill="none" stroke="#059669" stroke-width="1.5" opacity="0.15" />
+</svg>
